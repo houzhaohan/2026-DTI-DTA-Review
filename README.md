@@ -79,3 +79,23 @@ The experiments compare:
 - Dual ablation, replacing both representations.
 
 These comparisons help characterize the individual and complementary contributions of molecular and protein foundation models to prediction performance, particularly under cold-start settings.
+
+### 6. Key Results and Figures
+
+**Figure 6. DTI prediction performance on BIOSNAP**
+
+The five deep learning methods generally outperform AutoDock Vina and ChemBoost across all three evaluation settings. Model performance decreases under cold-start settings, with unseen-target prediction being more challenging than unseen-drug prediction.
+
+![Figure 6](result/picture/f6.png)
+
+**Figure 7. DTA prediction performance on KIBA**
+
+All six deep learning methods outperform ChemBoost across the three evaluation settings. Foundation model-based methods generally achieve better predictive performance, particularly when generalizing to unseen drugs or targets. Performance declines substantially under both cold-start settings.
+
+![Figure 7](result/picture/f7.png)
+
+**Figure 8. Foundation model ablation results**
+
+The full DTIAM and PMMR models generally outperform their ablation variants, demonstrating the benefits of pre-trained molecular and protein representations. Protein representation ablation has a particularly strong impact under the unseen-target setting, highlighting the importance of protein foundation models for target generalization.
+
+![Figure 8](result/picture/f8.png)
