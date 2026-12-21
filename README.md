@@ -64,7 +64,7 @@ Different metrics are used according to the prediction task.
 **DTA regression (KIBA):**
 - MSE — Mean squared error.
 - CI — Concordance index.
-- r²m — Modified squared correlation coefficient.
+- rₘ² — Modified squared correlation coefficient.
 
 Pairwise statistical comparisons are also performed to assess differences in predictive performance.
 
