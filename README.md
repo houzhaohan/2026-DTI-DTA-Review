@@ -18,12 +18,22 @@ The repository contains three main directories:
 
 Twelve representative methods are included, covering different computational paradigms.
 
+**DTI prediction models (BIOSNAP):**
+
 | Methodological category | Models |
 |---|---|
 | Knowledge-guided / Physics-based | AutoDock Vina |
 | Statistical machine learning | ChemBoost |
-| Supervised deep learning | MolTrans, DrugBAN, DeepDTAGen, DMFF-DTA |
-| Foundation model-based | ConPLex, MT-DTI, FusionDTA, SubMDTA, DTIAM, PMMR |
+| Supervised deep learning | MolTrans, DrugBAN |
+| Foundation model-based | ConPLex, MT-DTI, DTIAM |
+
+**DTA prediction models (KIBA):**
+
+| Methodological category | Models |
+|---|---|
+| Statistical machine learning | ChemBoost |
+| Supervised deep learning | DeepDTAGen, DMFF-DTA |
+| Foundation model-based | FusionDTA, SubMDTA, DTIAM, PMMR |
 
 The benchmark includes seven methods for DTI prediction and seven methods for DTA prediction, with five methods shared across the two task-specific groups.
 
@@ -68,11 +78,21 @@ Different metrics are used according to the prediction task.
 
 Pairwise statistical comparisons are also performed to assess differences in predictive performance.
 
-### 5. Foundation Model Ablation Studies
+### 5. Experimental Overview
 
-In addition to benchmarking predictive performance, controlled ablation experiments are conducted on DTIAM and PMMR to investigate the contributions of pre-trained molecular and protein representations.
+The experiments consist of three complementary components: DTI prediction, DTA prediction, and foundation model ablation studies.
 
-The experiments compare:
+**DTI Prediction**
+
+Seven DTI prediction methods are benchmarked on the BIOSNAP dataset to evaluate their ability to identify drug-target interactions. The experiments compare knowledge-guided and physics-based methods, statistical machine learning, supervised deep learning, and foundation model-based approaches under random-split, unseen-drug, and unseen-target settings.
+
+**DTA Prediction**
+
+Seven DTA prediction methods are evaluated on the KIBA dataset to assess their ability to predict quantitative drug-target binding affinity. The experiments compare statistical machine learning, supervised deep learning, and foundation model-based approaches under the same three evaluation settings.
+
+**Foundation Model Ablation Studies**
+
+Controlled ablation experiments are conducted on DTIAM and PMMR to investigate the contributions of pre-trained molecular and protein representations. The experiments compare:
 - Full models with both pre-trained representations.
 - Drug ablation, replacing pre-trained molecular representations.
 - Target ablation, replacing pre-trained protein representations.
