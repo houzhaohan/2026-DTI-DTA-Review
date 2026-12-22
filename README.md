@@ -102,20 +102,14 @@ These comparisons help characterize the individual and complementary contributio
 
 ### 6. Key Results and Figures
 
-The five deep learning methods generally outperform AutoDock Vina and ChemBoost across all three evaluation settings. Model performance decreases under cold-start settings, with unseen-target prediction being more challenging than unseen-drug prediction.
-
 ![Figure 1](result/picture/f6.png)
 
-*Figure 1. DTI prediction performance on BIOSNAP*
-
-All six deep learning methods outperform ChemBoost across the three evaluation settings. Foundation model-based methods generally achieve better predictive performance, particularly when generalizing to unseen drugs or targets. Performance declines substantially under both cold-start settings.
+*Figure 1. Performance comparison of seven DTI prediction methods on the BIOSNAP dataset under random-split, unseen-drug, and unseen-target settings. (A) AUROC, (B) AUPRC, (C) MCC, and (D) F1-score. All values represent the mean performance across five independent runs, except for AutoDock Vina, for which a single result is reported under each evaluation setting.*
 
 ![Figure 2](result/picture/f7.png)
 
-*Figure 2. DTA prediction performance on KIBA*
-
-The full DTIAM and PMMR models generally outperform their ablation variants, demonstrating the benefits of pre-trained molecular and protein representations. Protein representation ablation has a particularly strong impact under the unseen-target setting, highlighting the importance of protein foundation models for target generalization.
+*Figure 2. Performance comparison of seven DTA prediction methods on the KIBA dataset under three evaluation settings (random-split, unseen-drug, and unseen-target). (A) MSE, (B) CI, and (C) rₘ²*
 
 ![Figure 3](result/picture/f8.png)
 
-*Figure 3. Foundation model ablation results*
+*Figure 3. Performance comparison of DTIAM, PMMR, and their respective ablation variants under two cold-start settings. (A) DTIAM on the BIOSNAP dataset in terms of AUROC, AUPRC, MCC, and F1-score. (B) DTIAM and (C) PMMR on the KIBA dataset in terms of MSE, CI, and rₘ². All values represent the mean performance across five independent runs.*
