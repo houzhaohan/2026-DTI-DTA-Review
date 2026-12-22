@@ -25,7 +25,7 @@ Twelve representative methods are included, covering different computational par
 | Knowledge-guided / Physics-based | AutoDock Vina |
 | Statistical machine learning | ChemBoost |
 | Deep learning (supervised deep learning) | MolTrans, DrugBAN |
-| Deep learning (Foundation model-based) | ConPLex, MT-DTI, DTIAM |
+| Deep learning (foundation model-based) | ConPLex, MT-DTI, DTIAM |
 
 **DTA prediction models (KIBA):**
 
@@ -33,7 +33,7 @@ Twelve representative methods are included, covering different computational par
 |---|---|
 | Statistical machine learning | ChemBoost |
 | Deep learning (supervised deep learning) | DeepDTAGen, DMFF-DTA |
-| Deep learning (Foundation model-based) | FusionDTA, SubMDTA, DTIAM, PMMR |
+| Deep learning (foundation model-based) | FusionDTA, SubMDTA, DTIAM, PMMR |
 
 The benchmark includes seven methods for DTI prediction and seven methods for DTA prediction.
 
