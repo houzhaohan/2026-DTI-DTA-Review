@@ -78,7 +78,7 @@ Different metrics are used according to the prediction task.
 
 Pairwise statistical comparisons are also performed to assess differences in prediction performance.
 
-### 5. Experimental Overview
+### 5. Computational Experiments
 
 The experiments consist of three complementary components: DTI prediction, DTA prediction, and foundation model ablation studies.
 
