@@ -1,6 +1,6 @@
 # The Evolution of Computational Drug-Target Binding Prediction: From Knowledge-Guided to Foundation Model-Based Methods
 
-This repository provides a comprehensive benchmark of **12 representative drug-target interaction (DTI) and drug-target affinity (DTA) prediction models**, covering different methodological stages from knowledge-guided approaches and statistical machine learning to deep learning and foundation model-based methods.
+This repository provides a comprehensive benchmark of **12 representative drug-target interaction (DTI) and drug-target affinity (DTA) prediction models**, covering different methodological stages from knowledge-guided and physics-based methods to statistical machine learning and deep learning methods.
 
 The benchmark evaluates model performance on two widely used datasets, **BIOSNAP** for DTI classification and **KIBA** for DTA regression, with particular emphasis on generalization to unseen drugs and protein targets.
 
